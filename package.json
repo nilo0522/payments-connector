@@ -1,0 +1,58 @@
+{
+  "name": "@nilobot/payments",
+  "version": "0.1.0",
+  "description": "Unified payment integration for Stripe, PayMaya, GCash, and more",
+  "main": "./dist/index.js",
+  "module": "./dist/index.mjs",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.mjs",
+      "require": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "payments",
+    "stripe",
+    "paymaya",
+    "gcash",
+    "payment-gateway",
+    "typescript",
+    "philippines",
+    "subscription",
+    "checkout"
+  ],
+  "author": "nilobot",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/nilo0522/payments"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "dependencies": {
+    "stripe": "^17.5.0",
+    "axios": "^1.7.9"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
